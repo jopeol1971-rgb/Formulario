@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Datos del Usuario</title>
+</head>
+<body>
+    <h1>Perfil de Usuario</h1>
+    <p><strong>Nombre introducido:</strong> <span id="mostrarNombre"></span></p>
+    <p><strong>Correo introducido:</strong> <span id="mostrarEmail"></span></p>
+    <p><strong>Contraseña introducida:</strong> <span id="mostrarPass"></span></p>
+
+    <script>
+        // Al cargar, recuperamos los datos del almacenamiento local
+        document.getElementById('mostrarNombre').textContent = localStorage.getItem('tempNombre');
+        document.getElementById('mostrarEmail').textContent = localStorage.getItem('tempEmail');
+        document.getElementById('mostrarPass').textContent = localStorage.getItem('tempPass');
+    </script>
+    
+    <br>
+    <a href="index.html">Volver al formulario</a>
+</body>
+</html>
